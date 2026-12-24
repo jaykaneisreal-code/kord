@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "whenthebells",
+  "version": "1.0.0",
+  "name": "When the Bells Toll",
+  "description": "Ring every bell. Stay in the light.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.bells.Bells"
+    ],
+    "client": [
+      "com.example.bells.BellsClient"
+    ]
+  },
+  "depends": {
+    "minecraft": "1.21.1",
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "java": ">=21"
+  },
+  "accessWidener": "whenthebells.accesswidener"
+}
